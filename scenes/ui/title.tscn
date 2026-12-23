@@ -51,3 +51,7 @@ text = "New Game"
 [node name="OptionsButton" type="Button" parent="Menu" unique_id=1703909910]
 layout_mode = 2
 text = "Options"
+
+[node name="CreditsButton" type="Button" parent="Menu" unique_id=336050717]
+layout_mode = 2
+text = "Credits"

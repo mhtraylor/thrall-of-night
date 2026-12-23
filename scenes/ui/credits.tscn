@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://bd2j626u3no4e"]
+
+[ext_resource type="Script" uid="uid://cff456pxwnt8h" path="res://scenes/ui/credits.gd" id="1_oap8i"]
+
+[node name="Credits" type="Control" unique_id=795208743]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_oap8i")
+
+[node name="BackgroundColor" type="ColorRect" parent="." unique_id=427187808]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Viewport" type="Control" parent="." unique_id=1123958719]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Lines" type="VBoxContainer" parent="Viewport" unique_id=1881383588]
+layout_mode = 0
+offset_right = 182.0
+offset_bottom = 158.0
+alignment = 1
+
+[node name="CreditLineTitleLabel" type="Label" parent="Viewport/Lines" unique_id=307241816]
+layout_mode = 2
+text = "Code, Art, Music"
+
+[node name="CreditLineNameLabel" type="Label" parent="Viewport/Lines" unique_id=2071867309]
+layout_mode = 2
+text = "Matthew Traylor"
+
+[node name="CreditLineTitleLabel2" type="Label" parent="Viewport/Lines" unique_id=204451331]
+layout_mode = 2
+text = "Special Assistance"
+
+[node name="CreditLineNameLabel2" type="Label" parent="Viewport/Lines" unique_id=1793777921]
+layout_mode = 2
+text = "Stephen \"Powder\" Riley"
+
+[node name="CreditLineTitleLabel3" type="Label" parent="Viewport/Lines" unique_id=1579232639]
+layout_mode = 2
+text = "Very Special Assistance"
+
+[node name="CreditLineNameLabel3" type="Label" parent="Viewport/Lines" unique_id=1533300833]
+layout_mode = 2
+text = "\"Simple\" Pat Abernathy"
