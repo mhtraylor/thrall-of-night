@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://brqplg1nqhwnq"]
+
+[ext_resource type="Script" uid="uid://c4fpfsv30r7cx" path="res://scenes/ui/pause.gd" id="1_xld5c"]
+
+[node name="Pause" type="CanvasLayer" unique_id=954819828]
+process_mode = 2
+layer = 10
+visible = false
+script = ExtResource("1_xld5c")
+
+[node name="BackgroundColor" type="ColorRect" parent="." unique_id=49907987]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.8784314)
+
+[node name="Menu" type="VBoxContainer" parent="." unique_id=1236547177]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="Menu" unique_id=1049180040]
+layout_mode = 2
+text = "Paused"
+horizontal_alignment = 1
+
+[node name="ResumeButton" type="Button" parent="Menu" unique_id=1356767090]
+layout_mode = 2
+text = "Resume"
+
+[node name="OptionsButton" type="Button" parent="Menu" unique_id=1012852388]
+layout_mode = 2
+text = "Options"
+
+[node name="QuitButton" type="Button" parent="Menu" unique_id=1539849500]
+layout_mode = 2
+text = "Quit"
+
+[node name="OptionsHost" type="Control" parent="." unique_id=77469758]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2

@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://b2jb08koq3usk"]
+
+[ext_resource type="Script" uid="uid://dkowgw0qi63uk" path="res://scenes/ui/title.gd" id="1_g80e2"]
+[ext_resource type="Texture2D" uid="uid://buy4jpikf31nw" path="res://assets/gfx/ui/title_logo.png" id="1_t6us6"]
+
+[node name="Title" type="Control" unique_id=1015634945]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_g80e2")
+
+[node name="Logo" type="TextureRect" parent="." unique_id=1756773195]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 40.0
+grow_horizontal = 2
+texture = ExtResource("1_t6us6")
+stretch_mode = 3
+
+[node name="BackgroundColor" type="ColorRect" parent="." unique_id=954634826]
+z_index = -1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0627451, 0.0627451, 0.105882354, 1)
+
+[node name="Menu" type="HBoxContainer" parent="." unique_id=1080294724]
+layout_mode = 0
+offset_left = 135.0
+offset_top = 226.0
+offset_right = 335.0
+offset_bottom = 257.0
+alignment = 1
+
+[node name="NewGameButton" type="Button" parent="Menu" unique_id=713316076]
+layout_mode = 2
+theme_override_font_sizes/font_size = 12
+text = "New Game"
+
+[node name="OptionsButton" type="Button" parent="Menu" unique_id=1703909910]
+layout_mode = 2
+text = "Options"
